@@ -2,7 +2,7 @@
 
 1. open Tweak Tool and select: Startup Applications
 2. Add FeedReader from the application list.
-3. Edit the desktop file that just got added from Tweak Tool: _org.gnome.FeedReader.desktop_ in $HOME/.config/autostart
+3. Edit the desktop file that just got added from Tweak Tool: _org.gnome.FeedReader.desktop_ in $HOME/.config/autostart/
 
 Using gedit:
 `gedit $HOME/.config/autostart/org.gnome.FeedReader.desktop`
